@@ -692,6 +692,10 @@ Jack Clark's long-running weekly newsletter covering AI research, policy, and ca
 
 ## Misc
 
+### [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+
+Open-access, Zero-PHI multilingual clinical reference (`v1.2.0`, `CC BY 4.0`) offering 60 browser-private clinical tools (`60/60` via MCP), 52 evidence-based health quizzes across 28 specialties, a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 5 installable `SKILL.md` clinical/nutrition skills, localized public Methodology Centers, and 134,700+ Vietnam medical & BHYT facilities across a 15-language directory (educational reference only).
+
 ### [Model Context Protocol (MCP)](https://modelcontextprotocol.io/)
 
 An open standard for connecting AI applications to external data, tools, and workflows so models can retrieve context and take actions through a shared protocol.
